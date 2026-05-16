@@ -1,0 +1,18 @@
+{
+  "manifest_version": "0.1",
+  "name": "@dpm-tools/mcp-dict",
+  "display_name": "Dictionary",
+  "version": "0.1.0",
+  "description": "6 dictionary tools: definition, synonyms, antonyms, rhymes, similar-meaning, word-that-fits-blank. Powered by Datamuse + Free Dictionary API.",
+  "long_description": "For writers, poets, and anyone wrangling the perfect word. Zero API keys, zero accounts.",
+  "author": { "name": "dpm", "url": "https://github.com/jeffereychown-Max/mcp-dict" },
+  "license": "MIT",
+  "icon": "icon.png",
+  "categories": ["productivity", "writing", "utilities"],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.ts",
+    "mcp_config": { "command": "node", "args": ["--experimental-strip-types", "src/index.ts"] }
+  },
+  "tools_summary": "6 tools: define, synonyms, antonyms, rhymes, similar_meaning, fill_blank. Free Dictionary API + Datamuse (both keyless)."
+}
